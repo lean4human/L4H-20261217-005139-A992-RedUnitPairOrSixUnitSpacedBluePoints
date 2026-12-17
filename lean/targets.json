@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005139-A992-RedUnitPairOrSixUnitSpacedBluePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "771f28efb20c6583410cd612ee2f816eb75b32ff8b9dad0436420ec40ec6c1ae",
+      "source": {
+        "revision": "48b28e9aa75f56955606b7871163624e80c4e920",
+        "path": "README.md",
+        "sha256": "e36072f3022041c564adfaf4cff64dfe293c9e5ef512e2727e7f1af803bcd4c3",
+        "authors": [
+          "Jakob Führer",
+          "Géza Tóth"
+        ],
+        "locator": "Progressions in Euclidean Ramsey theory, Remarks, third paragraph. For the six-point progression, the authors ask whether the analogously defined maximum is at least two. Journal version, p. 9.",
+        "prior_credit": "Führer and Tóth posed this using the maximum length forced against a six-point progression in every dimension at least two. The lowest such dimension is the plane, and the planar assertion extends to each higher dimension by restriction. Interchanging the colors gives this formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose the Euclidean plane $\\mathbb{R}^2$ is colored red and blue so that no two red points are at distance $1$. Must there be six blue points of the form $a+j d$ for $j\\in\\{0,1,2,3,4,5\\}$, with $a,d\\in\\mathbb{R}^2$ and $\\lVert d\\rVert_2=1$?",
+          "title": "Führer and Tóth’s planar Euclidean Ramsey question for six unit-spaced blue points",
+          "value": "A positive answer raises the lower bound for the shortest avoidable unit-spaced blue progression to seven. A negative answer determines the shortest avoidable length to be six, by the five-point theorem."
+        },
+        "zh": {
+          "statement": "将欧氏平面 $\\mathbb{R}^2$ 染成红蓝两色，使任意两个红点之间的距离都不等于 $1$。是否必然存在六个蓝点，依次写成 $a+j d$，其中 $j\\in\\{0,1,2,3,4,5\\}$，$a,d\\in\\mathbb{R}^2$，且 $\\lVert d\\rVert_2=1$？",
+          "title": "Führer 与 Tóth 关于平面六个蓝色单位间距共线点的欧氏拉姆齐问题",
+          "value": "若答案为是，可规避的蓝色单位步长数列的最短长度至少为七。若答案为否，结合五点定理可得到最短长度恰为六。"
+        }
+      }
+    }
+  }
 }
